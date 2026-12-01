@@ -1,1 +1,1 @@
-# japanese-flashcards
+# Japanese flashcard website
